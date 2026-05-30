@@ -187,5 +187,6 @@ db/database.db
 cookiesFile
 uploadFile
 videoFile
+test_upload_assets/
 
 /uploader/bilibili_uploader/qrcode.png

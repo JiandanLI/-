@@ -1,0 +1,124 @@
+自动发布 项目说明
+
+一、项目位置
+
+本项目已安装在：
+F:\整理归档\视频转文字项目\social-auto-upload
+
+为了方便理解，本地使用名称为：自动发布
+原始开源项目地址：
+https://github.com/dreammis/social-auto-upload
+
+
+二、项目用途
+
+自动发布用于把图文、视频等内容自动发布到多个社交平台。
+
+当前项目支持的主要平台包括：
+- 小红书
+- 抖音
+- 快手
+- Bilibili
+- 视频号 / 腾讯
+
+本次已经实际跑通的是：
+- 小红书扫码登录
+- 小红书账号状态检查
+- 小红书图文测试发布
+
+
+三、已完成的安装内容
+
+已完成：
+- 安装 Git
+- 安装 uv
+- 克隆 social-auto-upload 项目
+- 创建 Python 虚拟环境 .venv
+- 安装项目依赖
+- 安装 patchright Chromium 浏览器组件
+- 生成 conf.py 配置文件
+- 验证 sau 命令可用
+
+项目命令入口：
+F:\整理归档\视频转文字项目\social-auto-upload\.venv\Scripts\sau.exe
+
+
+四、已验证账号
+
+小红书账号配置名：
+test
+
+Cookie 保存位置：
+F:\整理归档\视频转文字项目\social-auto-upload\cookies\xiaohongshu_test.json
+
+检查结果：
+valid
+
+
+五、已完成的测试发布
+
+已生成并上传一条小红书图文测试内容。
+
+测试图片位置：
+F:\整理归档\视频转文字项目\social-auto-upload\test_upload_assets\xiaohongshu-test-note.png
+
+测试标题：
+自动化发布测试，请忽略
+
+测试结果：
+图文发布成功
+
+
+六、常用操作命令
+
+进入项目目录：
+cd F:\整理归档\视频转文字项目\social-auto-upload
+
+激活虚拟环境：
+.venv\Scripts\activate
+
+查看总帮助：
+sau --help
+
+查看小红书帮助：
+sau xiaohongshu --help
+
+小红书登录：
+sau xiaohongshu login --account test --headed
+
+检查小红书登录状态：
+sau xiaohongshu check --account test
+
+上传小红书图文：
+sau xiaohongshu upload-note --account test --images "图片路径" --title "标题" --note "正文" --tags "标签1,标签2" --headed
+
+上传小红书视频：
+sau xiaohongshu upload-video --account test --file "视频路径" --title "标题" --desc "简介" --tags "标签1,标签2" --headed
+
+
+七、使用注意事项
+
+1. 正式发布前，建议先用测试内容验证流程。
+2. 小红书、抖音、快手等平台可能会出现验证码、扫码、人机验证，需要人工处理。
+3. 不要发布违规、虚假、侵权或未经授权的内容。
+4. 如果平台页面改版，自动化脚本可能需要更新。
+5. 如果 cookie 失效，需要重新执行登录命令。
+6. 批量发布前，建议先用 1 条内容跑通流程，再扩大数量。
+
+
+八、下一步建议
+
+建议下一步制作一个“自动发布素材表”，字段包括：
+- 平台
+- 账号名
+- 发布类型：图文 / 视频
+- 标题
+- 正文 / 简介
+- 标签
+- 图片路径
+- 视频路径
+- 是否定时
+- 定时时间
+- 发布状态
+
+这样以后可以从表格批量读取内容，实现更稳定的自动发布流程。
